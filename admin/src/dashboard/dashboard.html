@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - PULSE 911 Admin</title>
+    <link rel="stylesheet" href="../../public/assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../../public/assets/css/admin.css">
+    <link rel="stylesheet" href="../../public/assets/css/charts.css">
+</head>
+<body>
+    <div class="d-flex">
+        <!-- Sidebar will be inserted here -->
+
+        <div class="flex-grow-1">
+            <!-- Navbar will be inserted here -->
+
+            <main class="p-4">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h1>Dashboard</h1>
+                    <div id="currentDate"></div>
+                </div>
+
+                <!-- Stats Cards -->
+                <div class="row mb-4" id="statsCards">
+                    <!-- Stats will be loaded here -->
+                </div>
+
+                <!-- Charts Row -->
+                <div class="row mb-4">
+                    <div class="col-md-8">
+                        <div class="card chart-card">
+                            <div class="card-header">
+                                <h5 class="chart-title">Incidents Over Time</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="chart-container">
+                                    <canvas id="incidentsChart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card chart-card">
+                            <div class="card-header">
+                                <h5 class="chart-title">Incidents by Status</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="chart-container">
+                                    <canvas id="statusChart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Incidents -->
+                <div class="card">
+                    <div class="card-header">
+                        <h5>Recent Incidents</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="table-responsive">
+                            <table class="table table-hover" id="recentIncidentsTable">
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Title</th>
+                                        <th>Status</th>
+                                        <th>Town</th>
+                                        <th>Reported</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Recent incidents will be loaded here -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <!-- Footer will be inserted here -->
+        </div>
+    </div>
+
+    <script src="../../public/assets/js/bootstrap.bundle.min.js"></script>
+    <script src="../../public/assets/js/chart.min.js"></script>
+    <script src="../../public/assets/js/utils.js"></script>
+    <script src="../components/sidebar.js" type="module"></script>
+    <script src="../components/navbar.js" type="module"></script>
+    <script src="../components/footer.js" type="module"></script>
+    <script src="dashboard.js" type="module"></script>
+</body>
+</html>
